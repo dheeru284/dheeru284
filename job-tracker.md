@@ -46,3 +46,24 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-11-29 — no applications submitted
+
+Blocker: the session network again blocks every job site and job API (greenhouse.io, lever.co, ashbyhq.com, remotive.com, remoteok.com, himalayas.app, jobicy.com, weworkremotely.com, linkedin.com 403) and the FX-rate API. Only web-search snippets were available, so no posting could be opened, checked or applied to. Salary is not shown for any India-remote match below; none can be confirmed to meet ₹42 lakh/yr. No FX conversion was possible (no live rate).
+
+| Company | Role | Remote eligibility | Salary | Match (est.) | Source / URL | Status | Notes |
+|---|---|---|---|---|---|---|---|
+| HSO Group | Lead Technical Data Engineer (Fabric & Azure), 10+ yrs | Remote, India | "best in the market", not stated | ~85% | job-boards.eu.greenhouse.io/hsogroupbv/jobs/4959007101 | REVIEW — top pick | Fabric + ADF + Azure mandatory = core of your resume. Asks for Azure Data Engineer Associate cert "or equivalent"; your resume lists no certifications. Notice: immediate–30 days. Get salary before applying. |
+| HSO Group | (other India data roles) | India | not stated | ? | greenhouse.eu hsogroupbv jobs 4933753101, 4925850101 | REVIEW | Titles not visible in snippets. |
+| Rackspace | Lead Data Engineer (Azure) | India – Remote | not stated | ~75% | jobs.lever.co/rackspace/ba5b3cb0-9dd4-4023-8246-8a4ebc3a9481 | REVIEW | Details not readable. |
+| Algoworks | Principal Data Engineer – Real-time Data Platform | India, Remote | not stated | ~65% | algoworks.keka.com/careers/jobdetails/87241 | REVIEW | Databricks + Event Hubs streaming; streaming not on your resume. |
+| Dynatron Software | Sr. Analytics Engineer – Remote India | India | not stated | ~65% | portfoliojobs.llrpartners.com/.../85592600 | REVIEW | dbt + Snowflake/Databricks; posted Jul 2026, may be closed. |
+| YipitData | Senior Data Engineer | Remote, India (per snippet) | not stated | ~65% | job-boards.greenhouse.io/yipitdatajobs/jobs/7179707 | REVIEW | Stack not visible. |
+| Resilinc | Senior Data Engineer | unknown | not stated | ? | jobs.lever.co/resilinc/98e013c3-84ff-4596-8712-6401c0fb3d55 | REVIEW | Location unknown. |
+| Billigence | Senior Data Engineer (Azure Databricks) | India remote (contract) | not stated | ~85% | (from earlier run) | REVIEW | Still listed; Synapse→Databricks migration. |
+| Weekday clients | Senior DE / Fabric; Senior Databricks Engineer | India remote | ₹11–50 L; ₹15–30 L | — | apply.workable.com/weekday-1/... | REJECT | Minimum below ₹42 L. |
+| Two95 International | Senior Data Engineer, C2H | Remote | ₹12–24 L | — | apply.workable.com/two95-international-inc-3/... | REJECT | Below threshold. |
+| CazVid listing | Senior DE – Snowflake/Databricks | India/Pakistan/Nigeria | USD 2.3–3k/yr (as listed) | — | cazvid.com/job/...158716 | REJECT | Far below threshold / suspicious. |
+| GlobalLogic | Senior Data Engineer | Noida hybrid | — | — | globallogic.com | REJECT | Not remote. |
+
+Questions to answer before any future application: notice period / availability (resume shows Akamai ended Jan '26), current/expected salary in INR and USD, whether you hold any Azure certification.
