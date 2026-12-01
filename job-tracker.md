@@ -46,3 +46,29 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-01 — 0 applications submitted
+
+Network this run: jobs.lever.co reachable. Blocked: greenhouse.io, ashbyhq.com, remotive.com, teamtailor.com, databricks.com, jobicy.com, himalayas.app, workingnomads.com, api.lever.co, FX-rate APIs. So most leads could only be seen as search snippets. Lever applications also need a resume upload and a captcha, which this session can't complete. Nothing was submitted.
+
+Lever's India-remote board (jobs.lever.co/jobgether?location=India) was read directly. All four roles are posted by Jobgether "on behalf of a partner company" that isn't named, so the employer can't be verified.
+
+| Company | Role | Remote eligibility | Salary | INR/yr | Match | Job URL | Status | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Jobgether partner (unnamed) | Data Architect Lead (Fabric/Azure) | Remote, anywhere in India | INR 20–60 LPA | 20–60L | ~80% | https://jobs.lever.co/jobgether/db8be264-65ee-453a-b80c-fc83354ede3b | REVIEW (borderline) | Minimum is below ₹42L; the range overlaps it. Needs 2+ yrs of enterprise Fabric implementation. Resume shows Fabric at Akamai (2022–26) but not "implementation". Full-time. |
+| Jobgether partner (unnamed) | Data Engineer (8 yrs) PySpark/Azure/Databricks | Remote, India | not stated | — | ~70% | https://jobs.lever.co/jobgether/2c34f67a-35ee-40a3-8178-6d95fbcde691 | REVIEW | Strong stack match, but healthcare data (claims/FHIR/EHR) is required. Optum "Housecalls" work is healthcare-adjacent; FHIR/EHR isn't on the resume. Salary unknown. |
+| Jobgether partner (unnamed) | Azure Data Architect | Remote, India | not stated | — | ~75% | https://jobs.lever.co/jobgether/31e97ab4-4bb7-40c8-be8f-40362fd5e040 | REVIEW | ADF/Synapse/Databricks/Unity Catalog fit. Asks for 8+ yrs in data architecture and Erwin modelling, which the resume doesn't show. Salary unknown. |
+| Jobgether partner (unnamed) | Senior Microsoft Fabric Data Engineer (Contract) | Remote, India | not stated | — | ~60% | https://jobs.lever.co/jobgether/3553d7f7-2072-4987-9dda-825a881fe9ba | REVIEW (weak) | Needs SAP ECC/S4 extraction, a BigQuery migration and MLflow, none of which are on the resume. Contract. |
+| DISHER (client: supply chain org) | Senior Data Engineer | Remote, US | not stated | — | — | https://jobs.lever.co/disher/ebe682ca-72c5-4018-8dbc-cd08f69b1510 | REJECT | Requires US work authorization. |
+| Jobgether | Senior Data Engineer (e535768e, 0f35f05e, c44864eb) | India | — | — | — | jobs.lever.co/jobgether/... | REJECT | Expired (404). |
+| Resilinc | Senior Data Engineer (db05e6d3) | India remote | — | — | — | jobs.lever.co/resilinc/db05e6d3-... | REJECT | Expired (404). |
+| Smart Working Solutions | Senior Data Engineer (Contract) TH003 | — | — | — | — | jobs.lever.co/smart-working-solutions/f3b3e018-... | REJECT | Expired (404). |
+| Weekday clients | Senior Databricks / Fabric Data Engineer | India | INR 15–30 LPA / 11–50 LPA | — | — | apply.workable.com/weekday-1 | REJECT | Minimum is below ₹42L. |
+| NewVison | Senior Azure Databricks Expert | Pune remote | INR 12–25 LPA | — | — | remotive (snippet) | REJECT | Below the salary floor. |
+| Canonical | Data Engineer roles | EMEA only | — | — | — | greenhouse (snippet) | REJECT | India isn't eligible. Their worldwide data roles are Kafka infra or engineering manager, which don't match. |
+| Inficare Technologies | Senior Databricks Data Engineer | Worldwide (snippet) | USD 62/hr | ~₹1.1 Cr/yr (est.: 40 h/wk, about ₹85/USD, rate not live) | ~65% | https://remotive.com/remote/jobs/data/senior-databricks-data-engineer-6270132 | REVIEW (unverified) | Highest pay seen this run. AWS-heavy (S3, Glue, Airflow); the resume lists AWS without depth. Remotive is blocked, so it couldn't be opened. |
+| MediaRadar, Zensar, CAI, Billigence, Ness, phData, Firmable | Senior Data Engineer (Databricks/Snowflake) | India remote (snippets) | not stated | — | 70–85% | aggregator snippets | REVIEW (unverified) | Strong stack fit. Salaries undisclosed, so the ₹42L floor can't be confirmed. Host sites are blocked. Firmable (Australia) lists India remote and wants dbt + Snowflake + Spark. |
+
+Carried over from earlier runs, still unverified: Billigence, Climb AI, EXL.
+
+Summary: 22 found · 0 confirmed qualifying · 0 applied · 11 review · 11 rejected. Highest pay seen: Inficare USD 62/hr (unverified). Highest confirmed range: Data Architect Lead, ₹20–60 LPA.
