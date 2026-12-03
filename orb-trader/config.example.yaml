@@ -1,0 +1,55 @@
+# Copy to config.yaml and edit. Times are IST.
+
+# paper = real Angel prices, simulated fills, NOTHING is sent to the exchange.
+# live  = real orders. Also requires ORB_CONFIRM_LIVE=yes in your environment.
+mode: paper
+
+data_dir: data
+poll_seconds: 10
+max_consecutive_errors: 5
+
+# Liquid NSE stocks (EQ series symbol names). Keep it to ~10-25: Angel's
+# historical-candle API is rate limited and the bot polls every 5-min bar.
+watchlist: [RELIANCE, HDFCBANK, ICICIBANK, INFY, TCS, SBIN, AXISBANK, KOTAKBANK,
+            LT, BHARTIARTL, ITC, TATAMOTORS, MARUTI, SUNPHARMA, BAJFINANCE]
+
+strategy:
+  market_open: "09:15"
+  or_minutes: 15          # opening range = first 15 minutes
+  bar_minutes: 5          # signal on a 5-minute CLOSE above the range high
+  stop_mode: mid          # mid = range midpoint, low = range low
+  reward_risk: 2.0        # target = entry + 2R
+  min_range_pct: 0.3      # skip dead opens
+  max_range_pct: 2.5      # skip wild opens (stop would be huge)
+  min_risk_pct: 0.2       # stop must be at least 0.2% below entry
+  min_volume: 0
+  entry_cutoff: "11:00"   # no new entries after this
+  squareoff: "15:10"      # bot closes everything (Angel auto-squares ~15:15-15:20)
+
+risk:
+  capital: 100000         # rupees you allocate to this bot
+  max_loss_per_trade: 500 # rupees lost if the stop is hit (0.5% of capital)
+  daily_loss_limit: 1500  # stop trading for the day at -1500 (incl. open risk)
+  max_trades_per_day: 3
+  max_open_positions: 2
+  max_position_pct: 50    # one position <= 50% of capital (before leverage)
+  cash_buffer: 5000
+  min_reward_risk: 1.5
+  max_chase_R: 0.25       # skip if price already ran >0.25R past the signal
+  entry_start: "09:30"
+  entry_cutoff: "11:00"
+
+paper:
+  starting_cash: 100000
+  slippage_pct: 0.05
+
+# Approximate intraday equity charges. Verify against Angel's current charge sheet.
+charges:
+  brokerage_flat: 20
+  brokerage_pct: 0.1
+  stt_sell_pct: 0.025
+  exchange_txn_pct: 0.00297
+  stamp_buy_pct: 0.003
+
+# NSE trading holidays (YYYY-MM-DD). Update every year from nseindia.com.
+holidays: []
