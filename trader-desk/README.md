@@ -55,3 +55,13 @@ works.
 - Sentiment is a word count on headlines. No social-media feed is connected.
 - Alerts only check while the page is open and a ticker is loaded.
 - Whether a provider allows browser (CORS) requests is the provider's choice and can change. If a source fails, switch source or use CSV.
+
+## Claude skills
+
+The eleven [Day Trader skills](https://github.com/jakeschincariol/day-trader-skill)
+(MIT) are vendored in `.claude/skills/trader-*`, so Claude Code picks them up
+automatically in this repo as `/trader-scanner`, `/trader-news`,
+`/trader-timemachine` and so on. They need Python 3.8+ and nothing else. The
+SEC-backed ones (`trader-news`, `trader-analyst`) want `SEC_USER_AGENT` set to
+your name and email. `trader-broker` is paper-only by default and never sends an
+order without your confirmation.
