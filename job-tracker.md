@@ -46,3 +46,26 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-03 — 0 applications submitted, 2 roles need your input
+
+Access this run: job-boards.greenhouse.io and LinkedIn's public job pages were readable. Blocked or unusable: boards-api.greenhouse.io, api.lever.co / api.ashbyhq.com, builtin.com, remotive.com, databricks.com. jobs.lever.co answered 404 for every page, even whole company boards, so Lever postings could not be checked.
+Scanned: about 110 Greenhouse company boards, plus LinkedIn searches limited to remote India roles from the last 14 days (9 job titles, 302 unique postings). Not one India-eligible posting showed a salary. Your rules put roles with unknown pay in REVIEW, so nothing was submitted.
+
+### Needs your input (REVIEW)
+| Company | Role | Remote eligibility | Salary | Match | Job URL | Status | Notes |
+|---|---|---|---|---|---|---|---|
+| YipitData | Senior Data Engineer – Global Team (India) | India Remote (stated) | Not disclosed ("competitive") | ~85% | https://job-boards.greenhouse.io/yipitdata/jobs/7064418 | REVIEW – salary unknown | Open on 2026-12-03. Asks for 6+ yrs, PySpark, SQL, Delta and Databricks; Airflow, dbt and Snowflake are nice-to-have. Overlap with US hours during onboarding, then IST except 1–2 days a week. First hire on the team, with a path to lead it. Strong fit with your Databricks/Spark work at Microsoft and Akamai. |
+| JumpCloud | Staff Data Engineer, India | Remote ("all roles remote unless specified") | Not disclosed | ~70% | https://www.linkedin.com/jobs/view/4492634135 | REVIEW – salary unknown, skill gap | Asks for 10–12 yrs (you have ~10), cloud DW/lakehouse, data modeling and expert SQL/Python. Also wants batch plus streaming, Kafka and Airflow; your resume has no Kafka or production Airflow (Airflow appears only in coursework). |
+
+### Rejected this run
+| Company | Role | Reason |
+|---|---|---|
+| Canonical | Python & Kubernetes Software Engineer – Data (Worldwide) | Kubernetes/containers required, not on resume; more software engineering than data engineering |
+| Canonical | Engineering Manager – Data Platform (Worldwide) | People-manager role; resume does not show it |
+| Sumo Logic | Sr Data Engineer (Noida) | Hybrid in Noida, needs relocation |
+| Kaplan | Data Engineering Architect | Hybrid: 2 days a week in the Bengaluru office, more than your ≤4 days/month rule |
+| AgileEngine | Data Engineer ID89384 | Mid-level (2+ yrs); GCP/BigQuery mandatory; paid in INR, probably below the floor |
+| Dataiku | Sr Data Platform Engineer | Remote only in France, Spain or UK |
+| Resilinc (Lever 98e013c3, db05e6d3), Jobgether (Lever 0f35f05e, c44864eb, 6b0c5357) | Senior Data Engineer variants | Lever returned 404, so these could not be verified; probably closed |
+| ~290 LinkedIn "remote" India listings (Wolters Kluwer, Commonwealth Bank, Autodesk, Atlassian, Zillow, etc.) | Various | No salary shown, and most do not say the role is remote (LinkedIn's remote filter is unreliable). Not individually tracked. |
