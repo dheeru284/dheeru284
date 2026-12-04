@@ -46,3 +46,28 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-04 — 0 applications submitted, 8 to review
+
+**Why nothing was submitted:** none of the India-remote roles found advertise a salary at or above ₹42 lakh/yr. The rules make salary a hard requirement, so these are REVIEW, not APPLY. Network access was also narrower than on 2026-10-07: the Greenhouse/Lever/Ashby APIs, remotive, remoteok, himalayas, jobicy, paxos.com and phdata.io were blocked or would not resolve. LinkedIn guest search, job-boards.greenhouse.io and jobs.lever.co pages could be read.
+
+Searched LinkedIn (remote filter, last 14 days) with 7 title variations across India, Worldwide and Asia-Pacific (181 unique postings), plus web searches for worldwide, APAC and Fabric/Databricks remote roles. Match scores are judged against the resume (Azure, Databricks, Spark, ADF, Synapse, Fabric, SQL, Python, dbt, Snowflake; no Go, Kafka, Flink, Terraform or Kubernetes listed).
+
+### REVIEW: India-remote, salary not advertised or below threshold
+
+| # | Company | Role | Remote eligibility | Salary | Match | Job URL | Notes / blocker |
+|---|---|---|---|---|---:|---|---|
+| 1 | Wolters Kluwer | Senior Data Engineer (6+ yrs MS Fabric, Azure, ADF) | LinkedIn "remote", Chennai; not verified | not listed | ~85% (if remote) | https://www.linkedin.com/jobs/view/4485454777 | Closest stack match. Description would not load, so remote status and pay are unconfirmed. |
+| 2 | Jobgether (partner) / Weekday | Senior Data Engineer / Microsoft Fabric Engineer (Immediate Joiner) | Remote, India | INR 11–50 LPA | ~85% | https://jobs.lever.co/jobgether/6b0c5357-fdda-4b44-b71e-e26353b72323 | BORDERLINE: the minimum is below ₹42L and the maximum is above it. Intermediary listing (also on Bayt). "Immediate joiner." |
+| 3 | Precision Medicine Group (Precision AQ) | Principal Data Engineer | LinkedIn "remote", Bengaluru | not listed | ~70% | https://www.linkedin.com/jobs/view/4439145474 | Azure/AWS, Snowflake, dbt, Airflow, Terraform, IaC. Not a people-manager role. |
+| 4 | Flexera | Staff Data Engineer | LinkedIn "remote", India | not listed | ~65–70% | https://www.linkedin.com/jobs/view/4478106039 | Databricks-expert lakehouse role, but also heavy on Python APIs (FastAPI), PostgreSQL, Terraform and GitHub Actions. |
+| 5 | JumpCloud | Staff Data Engineer, India | Confirmed: remote within India | not listed | ~65% | https://jobs.lever.co/jumpcloud/60f9796e-9f63-416e-8c7b-8e16cd2ee3dc | 10–12 yrs fits. Python + **Golang marked must-have** (not on resume). Kafka/Airflow/Snowflake. |
+| 6 | Paxos | Data Platform Engineer | LinkedIn "remote", India; team across US/India time zones | not listed | ~60% | https://www.linkedin.com/jobs/view/4444486318 | AWS, Kafka, Kubernetes, Terraform, Snowflake, dbt. Spark experience is welcome. Apply only via paxos.com/careers (blocked here). |
+| 7 | Atlassian | Senior Data Platform Engineer | Work-from-anywhere in a country with an Atlassian entity (India yes) | not listed | ~60% | https://www.linkedin.com/jobs/view/4472711110 | Flink streaming and StarRocks, 7+ yrs. Stack gap. |
+| 8 | phData | Lead Data Engineer (India) | Remote-first, India | not listed | ~70% | (via jobera/workingnomads aggregators) | Posted 2026-05-13, possibly stale. phdata.io blocked; not verified. |
+
+### REJECTED (examples)
+- Below salary threshold: Weekday Sr DE (₹20–40L), Weekday Sr Databricks (₹15–30L), NewVison Azure Databricks (12–25L), Sparix contract (~₹1.4–1.5L/mo).
+- Office or hybrid, not remote: Thermo Fisher Sr Data Platform Eng (office), Walmart Staff DE (office), Commonwealth Bank Staff/Sr DE (Manyata office), Datavail Sr Azure DE (hybrid), BlackRock Lead DE (4 days in office), Persistent (hybrid).
+- Closed: G-P Staff Data Engineer (Greenhouse 6330426003 redirects to the board), Resilinc Staff DE – AI Solutions (Lever 404).
+- India not eligible (role tied to another country): Smart Working (Pakistan req), Gallagher (Sri Lanka), plus roles located in AU, UK, US, CA, SG, FR, DE, PL, FI and SE that appeared under the remote filter.
