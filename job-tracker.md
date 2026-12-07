@@ -46,3 +46,27 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-07: 0 applications submitted, 3 to REVIEW
+
+Network: job-board APIs (boards-api.greenhouse.io, api.lever.co, api.ashbyhq.com, remotive, remoteok, himalayas, FX APIs) are still blocked. The job-boards.greenhouse.io and jobs.lever.co HTML pages work, so I checked postings there directly. No application went in: none of the verified India-remote roles states a salary, and section 1 of the routine says not to invent one.
+
+Every lead from the earlier run is now closed or 404: Resilinc x2, the Jobgether Lever postings, Oportun R14287/R12399, the Nearform India role, Twilio 5985775, Precision AQ Senior DE x2, and dbt Labs.
+
+### REVIEW (verified open, India-remote, salary not stated)
+| Company | Role | Remote eligibility | Salary | Match | Job URL | Notes |
+|---|---|---|---|---|---|---|
+| Jobgether partner (US healthcare-tech, infusion/medication services) | Senior Data Engineer | India only, 100% remote contractor, US East Coast hours | Not specified | ~80% | https://jobs.lever.co/jobgether/4580a943-de98-4496-8ef2-d5905953cadc | Stack matches the resume: Databricks/Snowflake, SQL Server/Oracle/Synapse, pipelines and dashboards. The Optum Housecalls work is healthcare experience. Contractor role because the employer has no Indian entity, so pay is probably in USD. Ask for the rate before applying. Applications go through Jobgether's data-processing notice. |
+| Precision AQ (Precision Medicine Group) | Principal Data Engineer (Data Hub), Job 5995115004 | Remote, India | Not stated | ~65% | https://job-boards.greenhouse.io/precisionaq/jobs/5995115004 | 8+ yrs, IC principal role, no reports. Stack: Snowflake, dbt, Airflow/Dagster, Terraform, GitHub Actions, Redshift/S3. Resume covers Snowflake, dbt, SQL/Python and CI/CD. Terraform, IaC/GitOps and production Airflow are gaps. Also requires work authorization in the country of employment (India: yes). |
+| Jobgether partner | Senior Microsoft Fabric Data Engineer (On Contract) | India; "remote or hybrid depending on project" | Not specified | ~70% | https://jobs.lever.co/jobgether/3553d7f7-2072-4987-9dda-825a881fe9ba | Strong Fabric/Azure/Spark/Delta fit. It requires the DP-700 Fabric certification (DP-203 preferred), and the resume lists no certifications, so do not claim one. Possible hybrid requirement. |
+
+### REJECT
+- Sumo Logic, Senior Data Engineer (Databricks), Noida: hybrid on-site, needs relocation. https://job-boards.greenhouse.io/sumologic/jobs/8353318
+- HackerRank, Lead Data Engineer: hybrid Bangalore (no fully remote option).
+- Jobgether, Big Data Engineer (India): INR 5–20 LPA, below threshold; also needs 4+ yrs of Cassandra.
+- Jobgether, Fivetran Data Engineer (India): needs 2+ yrs of Fivetran (not on resume); mid-level 4–7 yrs.
+- Jobgether, FBS Data Engineer (India): mid-level (4+ yrs), salary unspecified, remote/office mix.
+- Weekday/Jobgether, Senior Fabric DE (INR 11–50 LPA): minimum is below ₹42L. Posting now closed.
+- Opvia, Senior Analytics Engineer: up to 25 LPA.
+- Discord Sr DE Ads / Staff DE, Reddit Analytics Engineer, GitLab analytics roles, Spotify, Nearform UK/Italy, Mutt Data (LatAm), Nium (Mumbai on-site): India not eligible.
+- Canonical "Home based - Worldwide" data/K8s roles: they are software engineering or manager roles rather than data engineering, so they're a weak match. Not pursued.
