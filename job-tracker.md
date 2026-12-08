@@ -46,3 +46,39 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-08 — 0 applications submitted
+
+**Why nothing was submitted:** this session can read some job pages (job-boards.greenhouse.io, jobs.lever.co, wellfound.com, linkedin.com guest search) through the fetch tool, but it cannot submit forms. Shell/browser egress to greenhouse, lever and ashby is blocked, and there is no logged-in browser. Blocked even for reading: api.ashbyhq.com, boards-api.greenhouse.io, remotive.com, himalayas.app, crossover.com, builtin*.com, jobs.dcg.co. LinkedIn guest search returned 429 after one query.
+
+FX assumption (not a live rate): 1 USD ≈ ₹88. Threshold ₹42L/yr ≈ $47.7k/yr.
+
+### REVIEW — strong, needs your input (ranked)
+
+| # | Company | Role | Remote eligibility | Salary | INR/yr (min) | Match | Status | Job URL | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | YipitData | Senior Data Engineer – Global Team (India) | India Remote (verified open 2026-12-08) | Not on posting. Company Wellfound band $100k–200k (company-wide, not role-specific) | unknown | 88% | REVIEW | https://job-boards.greenhouse.io/yipitdata/jobs/7064418 | Spark/PySpark/SQL/Delta/Databricks core; dbt/Snowflake nice-to-have. US overlap during onboarding, then IST + 1–2 US meetings/wk. Form requires: **minimum yearly salary in INR**, notice period/start date, **employment gaps** (resume ends Jan '26), why leaving, people-management experience, LinkedIn URL, reference-call acknowledgement. Apply yourself — best lead this run. |
+| 2 | Jobgether → unnamed US healthcare-tech | Senior Data Engineer | Remote, India only; contractor (no India entity) | Not stated | unknown | 80% | REVIEW | https://jobs.lever.co/jobgether/4580a943-de98-4496-8ef2-d5905953cadc | Python, advanced SQL, Databricks/Snowflake, Synapse/SQL Server, Power BI. US East Coast hours. Intermediary. |
+| 3 | IDT (also via Jobgether) | Senior Data Engineer (with AI/ML experience) | Remote, "Only accepting applicants from INDIA" | Not stated; B2B (USD gross) or FTE | unknown | 70% | REVIEW | https://jobs.lever.co/idt/5156a826-424f-46da-aa38-e86aec3b36aa | Duplicate: jobs.lever.co/jobgether/7e0d717e-d0b4-4eaa-bcd6-5a58e63b50bb. Requires Kafka, Hadoop, PL/SQL, Snowflake/Redshift — Kafka not on resume. 6+ yrs. |
+| 4 | Mercor (contract) | Data Engineer / Analytics Engineer | Remote India (per foundit snippet) | $35–70/hr | ≈ ₹64L (40h/wk × 52, estimate) | ~70% | REVIEW (unverified) | https://www.foundit.in/job/data-engineer-analytics-engineer-remote-35-70-hr-call-for-referral-india-40584662 | Hourly contract; posting date and live status unknown. |
+| 5 | Crossover / IgniteTech | Lead Data Engineer | Any country (per search snippet) | $60k/yr ($30/hr × 40 × 50) | ≈ ₹52.8L | ~65% | REVIEW (unverified) | https://www.crossover.com/job-roles/finance/t-a0sIj000001G9h0IAC/ignitetech-lead-data-engineer | crossover.com blocked here. Contractor, long assessment-based process. |
+| 6 | Sardine | Analytics Engineer | India Remote | INR 34–50L + equity | ₹34L (min) | 65% | BORDERLINE | https://jobs.dcg.co/companies/sardine/jobs/65884289-analytics-engineer | Min below ₹42L; range overlaps. dbt/Snowflake/Metaplane. Listing may be 6+ months old. |
+| 7 | Billigence | Senior Data Engineer – Azure Databricks | India Remote, contractor | Not stated | unknown | 85% | REVIEW (still unverified) | https://builtin.com/job/senior-data-engineer-azure-databricks/8738671 | Carried over from Oct. Y-Axis copy says expiry 11 Jun '26 — likely closed. |
+
+### REJECT
+
+| Company | Role | Reason |
+|---|---|---|
+| Opvia | Senior Data Engineer (Remote India) | ₹24–28 LPA, below threshold |
+| Opvia | Senior Analytics Engineer | ₹15–25L, below threshold |
+| EazyML | Senior Data Engineer (wellfound 4791926) | ₹17–40L, min below threshold |
+| Jobgether | Big Data Engineer (Cassandra) | ₹5–20L; Cassandra-ops focus, mismatch |
+| Indeed listing | Senior Data Engineer (Azure Databricks Lakehouse) | Up to ₹1.5L/month |
+| DistantJob | Senior Data Engineer (greenhouse 8538500002) | SQL Server/PowerShell focus, country eligibility unstated |
+| Persistent, UPS, Claidroid, Harris Computer | Databricks senior roles (LinkedIn) | City-based (Pune/Chennai), not remote; no salary |
+| Inflect, Rad AI, Cortex, SmarterDx, CodePath, Ondo Finance, Livefront, IT Associates, Oowlish | Senior Data Engineer | US-only remote |
+| Closed (404 / redirect to board / 410) | Resilinc 98e013c3; Jobgether 0f35f05e, 4d426592, 70ec7a0c, ad30c647, c6108318; Alimentiv fcc7752c; Motive 8019003002; Nearform 6251225003; Oportun 4740187005; YipitData 7140674; Wellfound 4555224 (₹50–60L remote DE) | Expired |
+
+### Summary
+- Found ~45 · Qualifying (verified open + India remote + strong match): 1 (YipitData; salary unstated) · Applied: 0 · Review: 7 · Rejected: ~38
+- Highest stated pay meeting the minimum: Mercor $35–70/hr (unverified). Highest match: YipitData 88%.
