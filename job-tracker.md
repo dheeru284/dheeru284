@@ -46,3 +46,35 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-10 — 0 applications submitted, 7 for review
+
+Why nothing was submitted: no role found today had **both** a confirmed India-remote eligibility **and** a published salary at or above ₹42 lakh/yr. Under the routine's rules that means REVIEW, not APPLY.
+Access this run: LinkedIn search (listing pages only; detail pages rate-limited), jobs.lever.co and jobs.ashbyhq.com readable. Blocked: Indeed, Glassdoor, Builtin, Remotive, Himalayas, WeWorkRemotely, RemoteOK, Greenhouse API/EU boards, company sites (e.g. phdata.io).
+Sources scanned: ~190 LinkedIn listings (India + Worldwide/APAC/EU/UAE/SG/AU), ~65 Ashby boards, ~30 Lever boards, web search.
+
+### REVIEW — India-remote confirmed, salary not published
+
+| Company | Role | Remote eligibility | Salary | Match | Job URL | Notes | Date found |
+|---|---|---|---|---:|---|---|---|
+| Jobgether (partner co. undisclosed) | Lead Data Engineer | Remote, India | not stated | 85% | https://jobs.lever.co/jobgether/826b129b-22e7-4eee-ab0d-f08cfb3485f2 | Azure/AWS Databricks, Delta, DLT, Unity Catalog, PySpark, ADF/Airflow, CI/CD, mentoring. 5+ yrs. Databricks cert "preferred". Intermediary; ask for band. | 2026-12-10 |
+| Outmarket AI | Senior Data Engineer | Remote US / Remote India | not stated ("competitive + equity") | 65% | https://jobs.ashbyhq.com/outmarket/f1ad2211-ad8e-4c7d-8fd3-350904f24e2c | Insurance AI startup. Wants Postgres + ClickHouse + Temporal/Airflow/Dagster; those are gaps on resume. | 2026-12-10 |
+| Jobgether (partner) | Senior Data Engineer | Remote, India (B2B or FTE) | not stated | 65% | https://jobs.lever.co/jobgether/7e0d717e-d0b4-4eaa-bcd6-5a58e63b50bb | Snowflake/Redshift, Spark, Kafka, PL/SQL. Kafka/Redshift not on resume. | 2026-12-10 |
+| Supabase | FinOps Data Engineer | Remote, Global | not stated | 55% | https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f | Strong global-remote employer, but role is AWS/GCP billing + BigQuery + dbt + Terraform; AWS/GCP/Terraform depth not on resume. | 2026-12-10 |
+| Kake | Senior Data Engineer (Analyst/Scientist) - Remote | LinkedIn lists Mumbai/Singapore, remote; pays in USD | not stated | ? | https://www.linkedin.com/jobs/view/4496482109 | One mirror (arc.dev) says "US visa required" — contradictory; verify before applying. | 2026-12-10 |
+| YMinds.AI (client undisclosed) | Senior Azure Data Engineer (Databricks, Scala, ADF, SQL Server), Remote | Remote, India | not stated | 85% | https://www.linkedin.com/jobs/view/4499245693 | Very close stack match; recruiter listing, "immediate joiners only", 113 applicants. Salary likely below floor — ask first. | 2026-12-10 |
+| Binance | Senior Data Engineer – Square (APAC Remote) | Greenhouse lists HK/SG/TW only | not stated | 60% | https://job-boards.eu.greenhouse.io/binance/jobs/5028320101 | India not named; ask recruiter whether India is in "APAC remote". | 2026-12-10 |
+
+### Borderline / Rejected
+
+| Company | Role | Reason |
+|---|---|---|
+| Rearc | Lead Data Engineer (Pune) | ₹40L–₹65L: minimum below ₹42L **and** hybrid in Pune. Strong Databricks match (~85%) — borderline if you'd accept hybrid. https://jobs.ashbyhq.com/rearc/ec811677-4b66-4059-9eaa-9c47a891bad6 |
+| Rearc | Senior Data Engineer (India) | Hybrid Pune/Bangalore, salary not stated. https://jobs.ashbyhq.com/rearc/180396cb-92a2-4f78-b38b-748eb4341e12 |
+| Jobgether | Big Data Engineer (India) | INR 5–20 LPA; also Cassandra-centric |
+| Jobgether | Fivetran Data Engineer (India) | 4–7 yr mid-level, Fivetran-specific; likely below floor |
+| Rearc / Socure / Plaid / Cohere / Cribl | Senior/Lead/Staff DE | US-only (remote USA or SF hybrid) |
+| ClickHouse, Chainlink Labs | Data Platform Engineer | EU / Americas only |
+| Revolut (UAE/PT/PL), OrderYOYO, Capco UK, Devoteam FR | Data/Analytics/Platform roles | Country-bound, India not eligible |
+| UAE/AU on-site roles (DXC, Luxoft, Bybit, Synechron, Macquarie, etc.) | Various | Relocation required |
+| India city listings (Citi, Persistent, Capgemini, UST, IBM, EXL, Atlassian, Databricks, etc.) | Various | Office/hybrid in India, not remote; no salary published |
