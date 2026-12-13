@@ -46,3 +46,27 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-13 — no applications submitted
+
+Blocker: this session can't reach job sites. greenhouse, ashby, workable, remotive, wearedevelopers, databricks.com, weworkremotely, himalayas and remoteok are all blocked by the network settings. LinkedIn's guest job search returned HTTP 429 (rate limited). Running a script against it was refused by the session's safety check, so I didn't retry it. Only web-search snippets and jobs.lever.co pages could be read. No posting could be fully verified for India eligibility, salary and open status, so nothing was submitted.
+
+| Company | Role | Source | Status | Notes |
+|---|---|---|---|---|
+| Databricks | Senior Forward Deployed Engineer (L5), Remote – India | databricks.com/company/careers/.../8876680002 | REVIEW (unverified) | Listed Remote – India. Customer-facing role, not pure DE. Salary not shown. Strong Databricks stack match. Site blocked here. |
+| Altamira.ai | Senior Azure Databricks Engineer | remotive.com/.../4502224 | REVIEW (unverified) | Snippet says "Worldwide". Salary and date unknown. |
+| Distil Networks (via WeAreDevelopers) | Sr Data Engineer (Azure & Databricks) | wearedevelopers.com/jobs/ext/7106800 | REVIEW (unverified) | Fully remote, "work from wherever you are", USD pay (amount not seen). Unity Catalog/Azure. |
+| Toptal | Senior Data Engineer – Azure Databricks, ML pipelines | weworkremotely.com | REVIEW (unverified) | Freelance network. Contractor. Rate not seen. |
+| JumpCloud | Staff/Senior Data Engineer, India (remote) | workingnomads.com | REVIEW (unverified) | Must be located in India (fits). Salary not seen. |
+| Altimate | Staff Data Engineer – India | resumegeni.com | REVIEW (unverified) | Remote India. Requires US Pacific overlap. Salary unknown. |
+| Xenon7 | Senior Databricks Engineer | apply.workable.com/xenon7 | REVIEW (unverified) | Site blocked. Details unknown. |
+| Resilinc | Staff Data Engineer – AI Solutions | jobs.lever.co/resilinc/1ebc862c... | REJECT | Posting 404 (closed). |
+| Jobgether | Senior Data Engineer / Lead DE Snowflake (India) | jobs.lever.co/jobgether/... | REJECT | Both postings 404 (closed). |
+| Smart Working Solutions | Senior Data Engineer (Remote, Contractual) | jobs.lever.co/smart-working-solutions/... | REJECT | Posting 404 (closed). |
+| Globalization Partners | Staff Data Engineer, India remote | greenhouse 6330426003 | REJECT | Snippet says closed. Also requires 12+ yrs (resume ~10). |
+| Weekday client | Senior Databricks Engineer, remote India | jobgether.com | REJECT | ₹15–30 LPA, below ₹42 LPA. |
+| Doodleblue | Senior DE (Azure Databricks Lakehouse), remote | in.indeed.com | REJECT | Up to ₹1.5 L/month, below ₹3.5 L. About 137 days old. |
+| DCM Infotech / Aquia | Senior DE Databricks | careerbuilder / usaremotejobs | REJECT | US-only. |
+| UPS / Geektrust / Kumaran (LinkedIn) | Senior Databricks DE/Developer | LinkedIn | REJECT | On-site Chennai/Bengaluru, not remote. Indian-employer pay is likely below threshold. |
+
+To get real applications from future runs: allow job-board hosts in this environment's network settings (greenhouse.io, ashbyhq.com, workable.com, remotive.com, himalayas.app, weworkremotely.com, databricks.com). Submitting also needs a way to log in to and fill application forms, which this cloud session doesn't have. As set up now, the routine can only find and verify roles; you have to apply yourself.
