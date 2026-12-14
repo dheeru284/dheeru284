@@ -46,3 +46,36 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-14 — no applications submitted
+
+Blockers this run:
+- The proxy again blocks most job sources (Indeed, Remotive, RemoteOK, Himalayas, WeWorkRemotely, Jobicy, Working Nomads, Greenhouse/Lever APIs, mongodb/elastic/databricks careers). LinkedIn's public job search and Greenhouse board pages work.
+- No logged-in LinkedIn or ATS session, so applications can't be submitted from here, even for verified roles.
+- No role found states both remote-from-India eligibility and a salary at or above ₹42 lakh/yr. India-based postings almost never publish pay.
+
+Method: LinkedIn public search (location India, Remote filter, past week) for 8 title variants → 124 unique postings. Checked details on 15. Also web searches for worldwide-remote Databricks roles and Greenhouse boards (Canonical, Grafana, GitLab, Sourcegraph). The LinkedIn "Remote" filter is unreliable: DriveWealth was tagged remote but says Hyderabad hybrid only.
+
+### REVIEW (pay likely ≥ ₹42L at staff/principal level, but not stated; remote status not confirmed)
+| Company | Role | Location | LinkedIn job ID | Match | Notes |
+|---|---|---|---|---|---|
+| ServiceTitan | Staff Data Engineer | Bengaluru | 4498713961 / 4483118801 | ~65% | 8+ yrs; Spark, Snowflake, dbt match; Kafka, Scala, Java not on resume |
+| Okta | Staff Data Platform Engineer | Bengaluru | 4499141129 | ? | Details not loaded (rate-limited) |
+| Zocdoc | Staff Analytics Engineer | Pune | 4498459383 | ? | Details not loaded |
+| Autodesk | Principal Data Engineer | Bengaluru | 4498669795 / 4498676600 | ? | Details not loaded |
+| Walmart Global Tech | (IND) Staff, Data Engineer | Bengaluru | 4483043425 / 4483037777 | ? | Details not loaded |
+| Gen | Senior Principal Data Engineer / Staff Data Engineer | Chennai / Pune | 4401602479, 4474057758 | ? | Details not loaded |
+| TEGNA | Lead Data Engineer – Snowflake | Bengaluru/Chennai | 4499379181 | ~65% | 10+ yrs; Snowflake, dbt match; AWS/Airflow light on resume |
+| Applied Systems | Staff Data Engineer | Bengaluru | 4499333289 | ~55% | GCP/BigQuery/Airflow; mixed remote/in-person |
+| Canonical | Python & Kubernetes Software Engineer – Data, Workflows, AI/ML & Analytics | Home based – Worldwide | job-boards.greenhouse.io/canonical | ~55% | Explicitly worldwide; software-engineering heavy (K8s not on resume); pay not shown |
+| Canonical | Engineering Manager – Data Platform | Home based – Worldwide | job-boards.greenhouse.io/canonical | ~50% | Resume shows no people-management |
+| BairesDev | Databricks Data Engineer | Worldwide (snippet) | remotive.com (blocked) | ~70% | Mostly LATAM contractors; India eligibility and pay unverified |
+
+### REJECT
+- DriveWealth, Senior Data Engineer (4499736115): Hyderabad hybrid only, no remote.
+- ASAPP, Lead Data Engineer (4501317174): perks point to office-based work in Bengaluru (onsite meals).
+- Billigence, Senior Data Engineer – Azure Databricks: listing expired 11 Jun 2026; it was a 6-month contract.
+- Weekday / NewVision Databricks listings: stated ₹15–30 LPA and ₹12–25 LPA, below ₹42 LPA.
+- GitLab database roles: Canada/US only.
+- Canonical Data Infrastructure (Kafka/OpenSearch) roles: EMEA only.
+- IBM, UPS, UST, EXL, Infosys and other services-firm roles: India office/services pay bands, generally below threshold.
