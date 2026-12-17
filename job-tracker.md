@@ -46,3 +46,37 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-17 — no applications submitted
+
+Blocker (same as October): this session's network policy blocks job sites and ATS APIs (greenhouse.io, lever.co, ashbyhq.com, builtin.com, databricks.com, remotive.com, himalayas.app, remoteok.com and others), as well as FX-rate APIs. So no posting could be opened, checked as still open, or applied to. Everything below comes from search-engine snippets and is unverified. INR conversions use an assumed ~₹88/USD (not a live rate). Threshold: ₹42L/yr (≈ $48k/yr).
+
+### REVIEW — worth your look (best first)
+
+| # | Company | Role | Remote eligibility | Salary (as seen) | INR/yr (est.) | Match | Link | Notes |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Databricks | Senior Forward Deployed Engineer (L5), also Staff FDE | Remote - India | not listed | unknown | ~70% | databricks.com/company/careers/professional-services-operations/senior-forward-deployed-engineer-sr-fde-l5-8876680002 | Strong Databricks fit. Customer-facing, ~20% travel. Some listings ask for a Databricks certification (not on resume), and Staff asks for 2+ yrs of GenAI/RAG work. Salary not listed; Databricks India pay is usually above your floor, but that is unconfirmed. |
+| 2 | YipitData | Senior Data Engineer – Global Team (India) | Remote, India | ₹30–45L (dreamworkhq); one Greenhouse snippet showed a garbled INR range starting at "83,00,000" | ₹30–45L, possibly ₹83L+ | ~70% | job-boards.greenhouse.io/yipitdatajobs/jobs/7179707 | BORDERLINE: range overlaps your floor. Stack is Spark/Airflow/dbt/Snowflake (you have Spark, dbt and Snowflake; Airflow only from coursework). Read the Greenhouse page for the real range. |
+| 3 | Billigence | Senior Data Engineer – Azure Databricks | Remote, India | not listed | unknown | ~90% | builtin.com/job/senior-data-engineer-azure-databricks/8738671 | Best stack match (Databricks, Delta Lake, Synapse migration, financial-services client). It is a 6-month contract, and the posting may date from March 2026, so it may be closed. Carried over from October. |
+| 4 | Billigence | Senior Data Engineer (Azure/Apache Kafka) | Remote, India | not listed | unknown | ~65% | builtin.com/job/senior-data-engineer-azure-apache-kafka/8584050 | Kafka is central to this role and is not on your resume. |
+| 5 | Dynatron Software | Sr. Analytics Engineer – Remote India | Remote, India | not listed | unknown | ~70% | portfoliojobs.llrpartners.com/companies/dynatron-software-2/jobs/85592600 | Stack is dbt plus Snowflake or Databricks. Posted Jul 2026, so it may be closed. |
+| 6 | Zensar / Enable Data / Ness / AgileEngine / Aptus Data Labs | Senior Data Engineer (Databricks/Spark) | Remote, India | not listed | likely below ₹42L | ~75% | via remotive.com / jobgether | Good stack fit, but these are India services firms whose comparable roles list ₹15–40L. Apply only if they confirm pay at ₹42L or more. |
+
+### REJECT
+
+| Company | Role | Reason |
+|---|---|---|
+| Visa (Pismo) | Staff Data Engineer | "Worldwide" appears only on an aggregator. The official listings are São Paulo or US-remote ($131–210k US). |
+| Inizio Partners | Senior Data Engineer – Databricks | US only ($160k). |
+| EPAM | Lead Data Engineer (Databricks & Spark) | Americas/LatAm only. |
+| Lumenalta | Lead Data Engineer – Databricks | Canada only. |
+| BairesDev | Senior Spark Data Engineer | Colombia only. |
+| Sparix Global | Senior Data Engineer (contractor) | India-only, but pay is shown as "140–150k per month", most likely INR (₹1.4L/mo). That is below the floor, and the employer couldn't be verified. |
+| Opvia | Senior Analytics Engineer | ₹15–25L. |
+| Weekday (client) | Senior Databricks Engineer | ₹15–30L. |
+| XCentium | Senior Data Engineer – Fabric/Databricks | ₹15–30L. |
+| Mutt Data, Care Access | (from October) | India not eligible. |
+
+Market note: snippets put India-remote senior and lead Azure/Databricks roles mostly at ₹15–40L. Roles at ₹42L or more almost all come from product companies (Databricks, YipitData-type) or USD-paying employers, and very few of those are open to India.
+
+To let future runs actually verify and apply: allow in the environment's network settings at least job-boards.greenhouse.io, boards-api.greenhouse.io, jobs.lever.co, api.lever.co, jobs.ashbyhq.com, api.ashbyhq.com, builtin.com, remotive.com and www.databricks.com. Submitting applications would also need a browser session logged into your accounts (LinkedIn etc.), which this cloud session doesn't have.
