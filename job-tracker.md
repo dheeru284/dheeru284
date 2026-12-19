@@ -46,3 +46,38 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-19 — no applications submitted
+
+Why nothing was submitted: this session can read Greenhouse and Lever job pages, but it cannot send application forms (no form submission, resume upload or CAPTCHA). The boards API and most aggregators (remotive, workable, builtin, remoterocketship, himalayas, llrpartners) are blocked by the session's network settings. Everything below was checked against the employer's own page unless it says otherwise.
+
+FX used: about ₹88–90 per USD. This is an assumption, not a live rate. ₹42 lakh/yr is roughly USD 47k.
+
+### Ready to apply — your action needed
+
+| Company | Role | Remote eligibility | Salary | INR/yr (min) | Match | Job URL | Status | Notes |
+|---|---|---|---|---|---|---|---|---|
+| YipitData | Senior Data Engineer – Global Team (India) | India Remote (stated on the employer page) | Not on the Greenhouse page. Wellfound shows USD 100–200k (unverified) | about ₹88L if the Wellfound figure is right | 85% | https://job-boards.greenhouse.io/yipitdata/jobs/7064418 | REVIEW → apply | Open. 6+ yrs; Spark/PySpark/SQL/Delta/Databricks are required (strong match with Microsoft and Akamai work). Airflow/dbt/Snowflake are nice-to-have. The form asks for your **minimum yearly salary in INR**. Suggested answer is ₹42,00,000 or higher, but you need to choose it. Several hours of US overlap during onboarding, then IST with 1–2 US-meeting days a week. |
+| Karat | Senior Data Engineer (India) | Remote, but **Bengaluru residents only** (proof of address needed) | Not listed | unknown | 65% | https://job-boards.greenhouse.io/karat/jobs/8987809002 | REVIEW | Open (tagged New). 7+ yrs. Stack is Postgres/Redshift/Airflow/Terraform/Docker/AWS. Your resume shows Airflow only from coursework and no Terraform or Docker, so this is a weaker match. Hours are 3–11pm IST. The form requires a **sworn statement under penalty of law** and a "sole employment" confirmation, so you need to approve it yourself. |
+
+### Rejected this run
+
+| Company | Role | Reason |
+|---|---|---|
+| ASAPP | Lead Data Engineer (jobs.lever.co/asapp-2/56af50eb-…) | Hybrid in Bangalore/Chennai, not remote. Strong Snowflake/dbt stack; worth reconsidering only if hybrid is acceptable |
+| HighLevel | Staff Engineer – Distributed Data Systems (India remote) | Database/infra engineering (sharding, NoSQL at 50k ops/s), not your profile |
+| Onehouse | Sr SWE, Distributed Data Systems (India-Remote) | Java/C++ systems engineering, a major skill mismatch |
+| G-P (Globalization Partners) | Staff / Senior Data Engineer, India | Postings closed. The only data engineering role left is in Poland |
+| Resilinc | Senior Data Engineer / Staff DE (India remote) | All postings return 404 (closed) |
+| FourKites | Senior Analytics Engineer – AI | Posting closed |
+| Opvia | Senior Analytics Engineer (Wellfound) | 410 Gone |
+| Climb AI | Senior Data Engineer (carried over) | United States remote only |
+| Jobgether listings (several) | Senior DE / Data Platform | Closed (404), or an intermediary with ₹1–2L/month posted, below the floor |
+| Weekday / Qureos / Tech Beam / Insight Global | Various India-remote DE | Posted pay is ₹15–40L/yr or $18–23/hr, below the floor |
+| Billigence | Senior DE – Azure Databricks (carried over) | Aggregator copies only, and one shows it expired Jun 2026. Treat as closed |
+| Inficare (Remotive) | Senior Databricks DE, worldwide, $62/hr | Could not open (remotive blocked). Needs AWS-heavy PySpark. Unverified |
+
+### Summary
+- Checked: about 20 postings. Qualifying candidates: 2 (both REVIEW). Applied: 0. Rejected: about 18.
+- Highest compensation: YipitData, USD 100–200k (unverified Wellfound figure). Highest match: YipitData (85%).
+- Searches mostly returned the same YipitData, Jobgether and Resilinc listings again. Very few India-remote postings publish a salary.
