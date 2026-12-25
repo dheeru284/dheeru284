@@ -46,3 +46,32 @@ Some UAE Lead roles are hybrid 3 days office / 2 remote, which breaks the 4-days
 - Climb AI (Ashby): page is JavaScript-rendered, details not readable without a browser -> still REVIEW.
 - Billigence, EXL: remoterocketship.com and dreamworkhq.com still blocked by proxy -> still REVIEW.
 - Reachable now: lever.co, greenhouse.io, ashbyhq.com, linkedin.com. Still blocked/403: bayt.com, gulftalent.com, ae.indeed.com, naukri.com, remoterocketship.com, dreamworkhq.com.
+
+## Run 2026-12-25: 0 applications submitted, 2 new entries to review
+
+**Why nothing was submitted:** no new India-remote role that fits the resume states a salary of ₹42 L/yr or more. Smart Working's form also requires current and minimum expected salary (not on the resume) and uses hCaptcha; Zorba AI applies through a LinkedIn sign-in.
+**FX:** about ₹92.4 per USD (21 Dec close, the latest found), so ₹42 L/yr is about $45,450.
+**Method:** 675 LinkedIn postings from the last 36 hours (India and worldwide remote searches, 120 requests, 1 failed). 553 untracked IDs matched by title; 551 descriptions were scanned by keyword and the closest read. 64 employer boards on Greenhouse, Lever and Ashby were read; 36 others were empty or unreadable. Indeed, iimjobs, Workable, Himalayas and We Work Remotely are blocked from this session.
+
+### New: REVIEW (salary not stated)
+| # | Company | Role | Remote eligibility | Match | Job URL | Source | Job ID | Date found | Notes |
+|---|---|---|---|---:|---|---|---|---|---|
+| 1 | Zorba AI | Azure Databricks Engineer (5+ yrs) | "100% remote", listed India | 80% | https://www.linkedin.com/jobs/view/4504973392 | LinkedIn | 4504973392 | 2026-12-25 | Databricks, PySpark, ADF, Synapse, Power BI all match. Title says "Databricks Certified"; no certification on the resume. MLflow and Delta Lake are must-haves and not listed on it. End client unnamed |
+| 2 | Smart Working | Senior Data Engineer [AS359] | Remote, India, full-time | 60% | https://jobs.lever.co/smart-working-solutions/5e442496-35bf-4133-a419-6f3859ea54e3 | Lever (employer) | 5e442496 | 2026-12-25 | 90%+ backend: Django and PostgreSQL. Django is not on the resume. UK hours |
+
+### Status changes
+- cmsMinds (4503585609) and Ruvira Offshore (4504650281): no longer accepting applications.
+- Still open: indigoChart (4505946976), dentsu (4499337810), Lingaro (4494346184), both AHEAD Senior Technical Consultant roles (34c87239, 972a6f45), Karat (8987809002), Smartsheet Staff (8204366), Bidgely (019160f2), Supabase FinOps (73ddf93b).
+
+### REJECTED this run
+- Sri Anjaneyam Consulting Senior DE (4504970632): ₹25–30 LPA, below the floor.
+- Crewlia Engineering Manager, AI Platforms (4506312944): $200–250k "national" US-style range, India eligibility doubtful, and an AI/LLM management role.
+- techolution Senior AWS DE (4504978621), Jobgether AWS DE (25cb8b31): AWS-centred.
+- Jobgether FBS SQL/Snowflake DE (6d4bb99c): Airflow, AWS and dbt, 4–6 yrs relevant experience; below senior level.
+- Jobgether Data Engineering Manager (79897503) and Level 2 (d308fede): GCP/BigQuery.
+- Version 1 Fabric consultant (4495415184): strong Fabric fit, but Bengaluru-based with no statement that it is remote.
+- TRG Principal DE (4504934383): Europe time zones. Mutt Data (Databricks): Latin America. Twilio: Ireland.
+- HackerRank, AgileEngine, Zimmer Biomet: hybrid.
+
+### Summary
+Found 675 on LinkedIn · Confirmed qualifying 0 · Applied 0 · New to review 2 · Highest new match 80% (Zorba AI) · Highest compensation: none stated on an eligible role that fits.
